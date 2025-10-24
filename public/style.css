@@ -1,0 +1,160 @@
+@keyframes floatStar {
+  0%, 100% { transform: translateY(0); opacity: 1; }
+  50% { transform: translateY(-10px); opacity: 0.8; }
+}
+.animate-floatStar {
+  animation: floatStar 6s ease-in-out infinite;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(3deg); }
+}
+.animate-float-slow {
+  animation: float-slow 8s ease-in-out infinite;
+}
+/* starAnimation.css */
+@keyframes floatRotate {
+  0% {
+    transform: translate3d(2.6626px, -5.3252px, 0px) scale3d(1.04793, 1.04793, 1) rotateZ(-5.3252deg);
+  }
+  25% {
+    transform: translate3d(4px, -8px, 0px) scale3d(1.1, 1.1, 1) rotateZ(5deg);
+  }
+  50% {
+    transform: translate3d(2px, -4px, 0px) scale3d(1.05, 1.05, 1) rotateZ(-5deg);
+  }
+  75% {
+    transform: translate3d(3px, -6px, 0px) scale3d(1.08, 1.08, 1) rotateZ(3deg);
+  }
+  100% {
+    transform: translate3d(2.6626px, -5.3252px, 0px) scale3d(1.04793, 1.04793, 1) rotateZ(-5.3252deg);
+  }
+}
+
+.star.is_2025 {
+  animation: floatRotate 12s ease-in-out infinite; /* slowed from 4s to 12s */
+}
+
+/* 🌌 Galaxy Background */
+body {
+  background-image: url("https://cdn.pixabay.com/photo/2016/11/29/09/32/galaxy-1867616_1280.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* makes it stay while scrolling */
+  color: white; /* optional text color for visibility */
+}
+@keyframes twinkle {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}
+
+.star-bg {
+  background: url("https://cdn.pixabay.com/photo/2016/11/29/09/32/galaxy-1867616_1280.jpg") no-repeat center center/cover;
+  animation: twinkle 5s infinite ease-in-out;
+}
+
+/* Container wrapper */
+.line-animation-wrapper {
+  overflow: hidden;
+  width: 100%;
+  background-color: #037ad4;
+  padding: 1.5rem 0; /* py-6 */
+}
+
+/* The scrolling flex row */
+.line-animation-track {
+  display: flex;
+  white-space: nowrap;
+  gap: 4rem; /* space between repeated blocks */
+  animation: marquee 12s linear infinite;
+  align-items: center;
+}
+
+/* Each repeated block */
+.line-animation-block {
+  display: flex;
+  gap: 2.5rem; /* space between items in block */
+  align-items: center;
+}
+
+/* Each word + icon pair */
+.line-animation-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* space between icon and text */
+}
+
+.line-animation-item img {
+  width: 2.5rem; /* 40px */
+  height: 2.5rem;
+}
+
+.line-animation-item span {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.05em;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-25%); /* adjust based on number of repeated blocks */
+  }
+}
+@media screen and (min-width: 1280px) {
+  .home-image-gerl {
+    width: 100%;
+    max-width: 140px;
+    margin-top: auto;
+    margin-bottom: 0;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -11px;
+  }
+}
+@keyframes float {
+  0%, 100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, -10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) scale(1.03) rotateZ(2.8deg);
+  }
+  50% {
+    transform: translateY(-8px) scale(1.03) rotateZ(2.8deg);
+  }
+}
+
+@keyframes leafFloat {
+  0%, 100% {
+    transform: translateY(0) rotateZ(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotateZ(6deg);
+  }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-leaf-float {
+  animation: leafFloat 3.5s ease-in-out infinite;
+}
+.wumpus-top { position:absolute; bottom:40px; overflow:hidden; height:130px; z-index:20; }
+.wumpus-legs { position:absolute; bottom:0; overflow:hidden; height:40px; z-index:0; }
